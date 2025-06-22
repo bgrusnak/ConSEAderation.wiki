@@ -9,7 +9,7 @@ Project of a completely autonomous floating platform for long-term living in ope
 ## Project Documentation
 
 ### 📋 General Overview
-- **[description.md](description.md)** — Complete platform and systems description
+- **[description.md](en-description)** — Complete platform and systems description
 
 ### 🏗️ Construction and Manufacturing
 - **[platform-construction.md](platform-construction.md)** — Platform construction and building

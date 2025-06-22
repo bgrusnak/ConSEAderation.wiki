@@ -9,7 +9,7 @@
 ## Документация проекта
 
 ### 📋 Общее описание
-- **[description.md](description.md)** — Полное описание платформы и всех систем
+- **[description.md](ru-description)** — Полное описание платформы и всех систем
 
 ### 🏗️ Конструкция и производство
 - **[platform-construction.md](platform-construction.md)** — Конструкция платформы и строительство
