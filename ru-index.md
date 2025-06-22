@@ -12,31 +12,31 @@
 - **[description.md](ru-description)** — Полное описание платформы и всех систем
 
 ### 🏗️ Конструкция и производство
-- **[platform-construction.md](platform-construction.md)** — Конструкция платформы и строительство
-- **[mini-fab.md](mini-fab.md)** — Мини-фабрика и производственные процессы
+- **[platform-construction.md](ru-platform-construction)** — Конструкция платформы и строительство
+- **[mini-fab.md](ru-mini-fab)** — Мини-фабрика и производственные процессы
 
 ### ⚡ Энергетика и инженерия
-- **[energy-systems.md](energy-systems.md)** — Энергетические системы платформы
-- **[water-system.md](water-system.md)** — Система водообеспечения и рециркуляции
-- **[pneumo-automation.md](pneumo-automation.md)** — Пневматическая и гидроавтоматика
-- **[electrochemistry.md](electrochemistry.md)** — Электрохимия и электротехнологии
+- **[energy-systems.md](ru-energy-systems)** — Энергетические системы платформы
+- **[water-system.md](ru-water-system)** — Система водообеспечения и рециркуляции
+- **[pneumo-automation.md](ru-pneumo-automation)** — Пневматическая и гидроавтоматика
+- **[electrochemistry.md](ru-electrochemistry)** — Электрохимия и электротехнологии
 
 ### 🌱 Биосистемы и питание
-- **[biosystem-food.md](biosystem-food.md)** — Биосистема и производство пищи
-- **[aquaponics-algae.md](aquaponic-algae.md)** — Аквапоника, водоросли и биотехнологии
-- **[garden.md](garden.md)** — Растительный план для морской платформы
-- **[food-diversity.md](food-diversity.md)** — Вкусовое разнообразие и культура питания
+- **[biosystem-food.md](ru-biosystem-food)** — Биосистема и производство пищи
+- **[aquaponics-algae.md](ru-aquaponic-algae)** — Аквапоника, водоросли и биотехнологии
+- **[garden.md](ru-garden)** — Растительный план для морской платформы
+- **[food-diversity.md](ru-food-diversity)** — Вкусовое разнообразие и культура питания
 
 ### 🧪 Материалы и химия
-- **[bioplastics-organics.md](bioplastics-organics.md)** — Биополимеры и органические циклы
-- **[hygiene-products.md](hygiene-products.md)** — Замкнутые циклы бытовой химии и гигиены
+- **[bioplastics-organics.md](ru-bioplastics-organics)** — Биополимеры и органические циклы
+- **[hygiene-products.md](ru-hygiene-products)** — Замкнутые циклы бытовой химии и гигиены
 
 ### 🛡️ Безопасность и управление
-- **[safety-comm.md](safety-comm.md)** — Безопасность, аварийные системы и связь
+- **[safety-comm.md](ru-safety-comm)** — Безопасность, аварийные системы и связь
 
 ### 💰 Экономика и перспективы
-- **[economics.md](economics.md)** — Экономика платформы
-- **[emerging-tech.md](emerging-tech.md)** — Перспективные и внедряемые технологии
+- **[economics.md](ru-economics)** — Экономика платформы
+- **[emerging-tech.md](ru-emerging-tech)** — Перспективные и внедряемые технологии
 
 ---
 
