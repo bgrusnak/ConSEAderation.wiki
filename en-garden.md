@@ -16,7 +16,7 @@
 
 ## 2. Main Groups and Recommended Volumes
 
-### 2.1 Vegetables, Leaves, Greens (basis)
+### 2.1 Vegetables, Leaves, Greens (en-basis)
 
 | Culture                | Volume/quantity              | Important properties                     |
 |------------------------|------------------------------|------------------------------------------|
@@ -36,7 +36,7 @@
 | Culture             | Quantity         | Features                       |
 |---------------------|------------------|--------------------------------|
 | Strawberry (day-neutral, everbearing)   | 80–100 bushes | Bears fruit year-round (no winter dormancy) |
-| Raspberry (everbearing)                 | 20–30 bushes  | On annual shoots, harvest in "waves"   |
+| Raspberry (en-everbearing)                 | 20–30 bushes  | On annual shoots, harvest in "waves"   |
 | Blackberry (everbearing, hybrid)        | 15–20 bushes  | Nearly continuous harvest possible         |
 | Blueberry, blackberry                   | 15–20 bushes  | Seasonal, part for preservation           |
 | Pomegranate, fig, feijoa, guava, passion fruit, papaya | 3–5 trees/bushes each | Tropical/subtropical, year-round |
@@ -64,12 +64,12 @@
 
 | Culture                   | Features                       |
 |---------------------------|--------------------------------|
-| Ice plant (Mesembryanthemum)| Salad, succulent, tasty and decorative |
+| Ice plant (en-Mesembryanthemum)| Salad, succulent, tasty and decorative |
 | Samphire (Crithmum maritimum)| Marine delicacy, salad         |
 | Nasturtium                  | Edible flowers and leaves         |
 | Golden pothos               | "Home ginseng," food and phytotherapy |
 | Malabar spinach             | Edible vine                   |
-| Passion fruit (passiflora)  | Ever-bearing vine, fruits and flowers |
+| Passion fruit (en-passiflora)  | Ever-bearing vine, fruits and flowers |
 | Tropical amaranth           | Leaf feed, grain, nutrition      |
 | Borage (cucumber herb)      | Leaves and flowers in salads          |
 | Blue clitoria (Clitoria ternatea, butterfly pea) | Flowers for tea, coloring pigment  |
@@ -78,8 +78,8 @@
 | Chinese bitter melon        | Vegetable and medicine                 |
 | Curry leaf, pandanus        | Spices, leaves                   |
 | Glasswort, sea purslane, sea fennel | Marine, vitamin, drought-resistant |
-| Fireweed tea (willowherb)   | Vitamin drink               |
-| Spirulina, chlorella (microalgae) | Protein, food supplements         |
+| Fireweed tea (en-willowherb)   | Vitamin drink               |
+| Spirulina, chlorella (en-microalgae) | Protein, food supplements         |
 
 ---
 
@@ -88,7 +88,7 @@
 | Product         | Culture               | Required quantity/area   |
 |-----------------|----------------------|---------------------------|
 | Coffee          | Chicory, dandelion     | 300–400 m² (full coverage), 20–30 m² (ritual consumption) |
-| Tea             | Fireweed (willowherb)  | 60–70 m² (full coverage), 10–15 m² (weekly)              |
+| Tea             | Fireweed (en-willowherb)  | 60–70 m² (full coverage), 10–15 m² (en-weekly)              |
 | Cocoa/chocolate | Carob (locust bean tree)| 10–12 trees (full replacement), 2–3 — "for dessert"                |
 
 ---
@@ -109,7 +109,7 @@
 
 ## 4. Practical Areas
 
-- **Vegetable beds (intensive):** 70–100 m²
+- **Vegetable beds (en-intensive):** 70–100 m²
 - **Berry and shrub areas:** 30–40 m²
 - **Trees and tropical cultures in pots/mounds:** 40–50 units
 - **Herbs and spices:** 10–15 m²
@@ -143,9 +143,9 @@
 
 ## 7. List of Recommended Unusual and Tropical Plants (unusual flavors, aesthetics, new nutritional properties)
 
-- Papaya, banana (dwarf), pineapple, sapote
+- Papaya, banana (en-dwarf), pineapple, sapote
 - Feijoa, guava, passion fruit
-- Dragon fruit (pitaya)
+- Dragon fruit (en-pitaya)
 - Moringa, Malabar spinach, amaranth
 - Okra, yam, taro, sweet potato
 - Borage, lemongrass, fennel, curry leaf
@@ -162,8 +162,8 @@
 - **Satsuma:** Owari, Okitsu, Miyagawa — ultra-early, seedless, with most easily separable peel
 - **Mandarins for containers:** clementine, calamondin, kumquat
 - **Strawberry:** Albion, San Andreas, Evie-2, Mara des Bois (everbearing, day-neutral)
-- **Raspberry:** Heritage, Polka, Autumn Bliss (everbearing)
-- **Blackberry:** Prime-Ark Freedom, Prime-Jan (everbearing)
+- **Raspberry:** Heritage, Polka, Autumn Bliss (en-everbearing)
+- **Blackberry:** Prime-Ark Freedom, Prime-Jan (en-everbearing)
 
 ---
 

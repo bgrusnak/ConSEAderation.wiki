@@ -89,7 +89,7 @@ The system combines aquaponics, hydroponics and microalgae cultivation in closed
 
 ## Autonomy and Strategic Reserves
 
-- All main system components (fish, plants, microalgae, bacteria) stored as living/dormant/frozen material (biobank).
+- All main system components (fish, plants, microalgae, bacteria) stored as living/dormant/frozen material (en-biobank).
 - Emergency feed reserves (dry algae, preserved plants, concentrates) ensure 2–3 months survival in emergency mode.
 - With minimal culture/strain replenishment every 2–3 years, system can work for decades.
 

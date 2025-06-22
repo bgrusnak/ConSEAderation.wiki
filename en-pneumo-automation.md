@@ -8,7 +8,7 @@ The entire platform is automated using pneumatics and hydro-automation. This gua
 - **Pneumatic valves and relays** for water, air, biogas, sewage, irrigation, ventilation
 - **Pneumatic actuators for dampers, hatches, doors**
 - **Pneumatic signaling and emergency systems** (pressure gauges, sirens, mechanical indicators)
-- **Pneumonics** High-speed (kilohertz) logic based on Coandă effect. (AND, OR, NOT, timers, reversers, sequential commands)
+- **Pneumonics** High-speed (en-kilohertz) logic based on Coandă effect. (AND, OR, NOT, timers, reversers, sequential commands)
 
 ## Technology
 

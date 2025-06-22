@@ -79,7 +79,7 @@ This document describes the economics of construction, equipment and operation o
 
 ---
 
-## Living Economics (TCO)
+## Living Economics (en-TCO)
 
 - For 15 permanent residents, 10-year calculation:
     - Total capital and operating costs — $1,320,000–1,470,000 (considering average operating expenses).

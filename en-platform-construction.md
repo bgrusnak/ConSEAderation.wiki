@@ -57,7 +57,7 @@ The platform is designed for long-term autonomous operation in open sea. The mai
 
 ### Layout
 
-#### Second Floor (residential)
+#### Second Floor (en-residential)
 
 - 8 double occupancy sections of 24 m² with bathrooms (4 in each "wing" on both sides of section),  
 - 8 single occupancy sections of 18 m² with bathrooms,  
@@ -65,7 +65,7 @@ The platform is designed for long-term autonomous operation in open sea. The mai
 - Work offices, library, medical station, server room, technical facilities,  
 - Internal "gallery" overlooking terrace/courtyard.
 
-#### First Floor (public)
+#### First Floor (en-public)
 
 - Kitchen, dining room, wardroom (dining hall, recreation hall),  
 - Warehouses, cold storage,  

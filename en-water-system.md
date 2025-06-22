@@ -41,7 +41,7 @@ Water is extracted exclusively through **low-temperature distillation** (solar a
 ## Recirculation and Secondary Use
 
 - **Technical and "gray" water** (from washbasins, showers, laundry, washing, farm) collected separately, passes coarse filtration (mesh/sand/biofilter), part used again for irrigation, wet cleaning, equipment cooling.
-- **Black water** (toilets) undergoes separation, biofiltration, part of liquid evaporates on solar areas, remainder is further treated for household needs or discharged only after safe composting.
+- **Black water** (en-toilets) undergoes separation, biofiltration, part of liquid evaporates on solar areas, remainder is further treated for household needs or discharged only after safe composting.
 - **Condensate from engineering systems** (climate, ventilation, "sweating" pipes) also returned to circulation.
 - **80–90%** of all consumed water returns to circulation, new losses compensated only by distillation.
 

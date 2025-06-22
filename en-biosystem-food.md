@@ -3,7 +3,7 @@
 ## Key Elements and Parameters
 
 - **Nutrition standard:** per person — 500 g protein, 500 g vegetables/fruits, 150 g grains/day (+20% reserve).
-- **Livestock:** guinea pigs (sea guinea pig, hybrids and pure lines — minimum 8), goats (2 lines × 4 heads), Vietnamese pigs (2 lines × 4 heads), poultry (3 lines), fish (3–4 lines per breed, sturgeon, tilapia, other options) (10–15 m³ water), insects (insectarium).
+- **Livestock:** guinea pigs (sea guinea pig, hybrids and pure lines — minimum 8), goats (2 lines × 4 heads), Vietnamese pigs (2 lines × 4 heads), poultry (3 lines), fish (3–4 lines per breed, sturgeon, tilapia, other options) (10–15 m³ water), insects (en-insectarium).
 - **Plants:** hydroponics/aquaponics — up to 300 m² (vegetables, grains, root crops); garden of dwarf/low-growing fruit trees and halophytes (barrier and nutrition).
 - **Microalgae:** 1–1.5 m³ photobioreactors, up to 3 tons biomass per year (for feed, supplements, emergency food).
 - **Fungi and worms:** substrate from organics and hydroponic remains, protein and biodegradation. Oyster mushrooms, champignons, shiitake ?? TODO: Discuss
@@ -22,9 +22,9 @@
 
 | Indicator        | Per 1 person/day | Per 15 people/day | Per 15 people/year |
 |------------------|------------------|-------------------|-------------------|
-| Protein (g)      | 500              | 7,500             | 2,737,500         |
-| Vegetables/fruits (g) | 500         | 7,500             | 2,737,500         |
-| Grains (g)       | 150              | 2,250             | 821,250           |
+| Protein (en-g)      | 500              | 7,500             | 2,737,500         |
+| Vegetables/fruits (en-g) | 500         | 7,500             | 2,737,500         |
+| Grains (en-g)       | 150              | 2,250             | 821,250           |
 | Water (l, food)  | ~3               | ~45               | ~16,400           |
 
 *+20% food reserve for crop failure, increased load or long-term guest composition.*
@@ -36,7 +36,7 @@
 - **Guinea pigs (sea guinea pigs, meat breed):** hybrid and pure lines, minimum 8 heads, 24-36 offspring — fast turnover, compactness, high protein yield.
 - **Goats:** two genetic lines, 4 heads each, 3-4 offspring — source of milk and meat, resistant to conditions, important for amino acid balance.
 - **Vietnamese pigs:** two lines of 4 heads each, 6-8 offspring — meat, waste processing, fast herd recovery.
-- **Poultry:** quail, chickens, minimum three lines (meat) for each species, 4-6 individuals per line, 10-40 offspring per species.
+- **Poultry:** quail, chickens, minimum three lines (en-meat) for each species, 4-6 individuals per line, 10-40 offspring per species.
 - **Fish:** 3–4 lines per breed, main volume — sturgeon, tilapia, hybrid or local variants, total 10–15 m³ water.
 - **Insects:** insectarium for protein and feed base (mealworm, zophobas, others).
 - **Microalgae:** 1–1.5 m³ photobioreactors, annual yield up to 3 tons dry biomass (partly for feed, partly as emergency food and vitamin-mineral supplement).

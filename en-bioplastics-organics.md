@@ -18,7 +18,7 @@ This block is designed to describe the production, processing and use of bioplas
 ## Main Products and Semi-finished Products
 
 - **Bioplastics**:  
-    — Polylactide (PLA), polyhydroxyalkanoates (PHA), starch-containing plastics  
+    — Polylactide (en-PLA), polyhydroxyalkanoates (en-PHA), starch-containing plastics  
     — Forming containers, packaging, parts for technical systems  
     — 3D printing consumables, cases, tooling, fittings  
     — Sheets and "bio-plywood" for partitions, housings, small engineering solutions

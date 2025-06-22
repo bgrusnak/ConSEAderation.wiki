@@ -5,7 +5,7 @@ The platform uses electrochemical methods to obtain essential reagents (chlorine
 
 ## Main Directions
 
-- **Seawater electrolysis:** production of chlorine, hypochlorite, alkali (NaOH), hydrogen and oxygen
+- **Seawater electrolysis:** production of chlorine, hypochlorite, alkali (en-NaOH), hydrogen and oxygen
 - **Galvanics, electrodeposition:** restoration and repair of metal contacts, corrosion protection, component coating, growing metal structures
 - **Electroorganic synthesis:** production of hydrogen peroxide, bleach, biocides
 - **EDM (electrical discharge machining):** drilling, burning through hard materials, for tool repair

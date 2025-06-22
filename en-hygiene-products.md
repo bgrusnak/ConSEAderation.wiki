@@ -44,7 +44,7 @@
 ### 2.4. **"Hypochlorite – Disinfection – Water – Electrolysis" Cycle**
 
 * **Raw material**: brine after desalination (concentrated NaCl).
-* **Process**: electrolysis → NaClO, NaOH, H₂, Cl₂, Mg(OH)₂/Ca(OH)₂ precipitates.
+* **Process**: electrolysis → NaClO, NaOH, H₂, Cl₂, Mg(en-OH)₂/Ca(en-OH)₂ precipitates.
 * **Use**: disinfection, alkali and reagent production.
 * **Disposal**: chlorine and hypochlorite decompose, water residues return to system, precipitates used as fertilizers or in technical processes.
 

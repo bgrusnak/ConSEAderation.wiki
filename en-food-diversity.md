@@ -12,7 +12,7 @@ The task of this block is to create a list of cultures, spices, fermentations an
 ### 1. Aromatic Herbs and Spices
 
 - **Basil, parsley, dill, cilantro, coriander, mint, thyme, rosemary, sage, marjoram** — grown in hydroponics or in windowsill boxes, require little space, quickly yield harvest, tolerate crop rotation well.
-- **Garlic, green onion, chives, celery (leafy)** — indispensable for flavoring main dishes, easily renewable from bulbs/cuttings.
+- **Garlic, green onion, chives, celery (en-leafy)** — indispensable for flavoring main dishes, easily renewable from bulbs/cuttings.
 
 ### 2. Heat and Aromatics
 
@@ -44,7 +44,7 @@ The task of this block is to create a list of cultures, spices, fermentations an
 
 - **Fermentation (cabbage, radish, cucumbers, rutabaga, kimchi)** — richness of taste and probiotics, way to store surplus and "diversify" the table.
 - **Marinades and pickles** — make possible "long" spiciness and taste saturation.
-- **Yogurts, kefir, cheese starters** — if there's a milk source (goats), then homemade fermented milk products are one of the most important taste and food "joys."
+- **Yogurts, kefir, cheese starters** — if there's a milk source (en-goats), then homemade fermented milk products are one of the most important taste and food "joys."
 
 ---
 

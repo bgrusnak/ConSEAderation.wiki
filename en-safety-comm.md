@@ -43,7 +43,7 @@ The platform safety system is designed for long-term autonomous operation in ope
 
 - Emergency lifeboats/rafts with motor, emergency water and food supply, individual life jackets, thermal protection suits.
 - Go-bag for everyone — documents, minimal communications, individual emergency kit.
-- Satellite beacon (EPIRB), individual beacons and automatic radio tags for entire team.
+- Satellite beacon (en-EPIRB), individual beacons and automatic radio tags for entire team.
 - Clearly marked evacuation routes and practiced drill schedule.
 
 ---
@@ -60,7 +60,7 @@ The platform safety system is designed for long-term autonomous operation in ope
 
 - Satellite communications (double backup, main and emergency terminal, independent power supply).
 - VHF/HF radio stations (for marine, emergency and internal communications), pagers and public address network for quick notification inside platform.
-- Internal local network (intranet) for messaging, planning and operational coordination.
+- Internal local network (en-intranet) for messaging, planning and operational coordination.
 - All channels encrypted, critical data backup on independent media.
 
 ---

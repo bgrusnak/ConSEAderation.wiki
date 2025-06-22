@@ -8,7 +8,7 @@ The platform's energy system is built on renewable sources (wave, wind, solar) w
 
 ## Main Energy Sources
 
-### Wave Energy (OWC)
+### Wave Energy (en-OWC)
 
 - 12 oscillating water columns (OWC chambers) integrated into the platform's support columns.
 - Maximum peak power at 2.5 m wave height — up to 560 kW; in real conditions — 150–400 kW.
@@ -16,7 +16,7 @@ The platform's energy system is built on renewable sources (wave, wind, solar) w
 - **Key innovation:**  
     - Air from the OWC chamber passes through passive "Tesla valves" that separate flows and directs them to two independent "unidirectional" turbines (or to one with two inputs).
     - This avoids losses on the reverse stroke, increases efficiency, reduces vibrations, and uses maximally simple mechanics.
-    - Part of the flow (through a special line with a check valve) goes directly to pneumatic drive — for low-pressure compressor/pump (tools) and high-pressure (scuba tank charging).
+    - Part of the flow (through a special line with a check valve) goes directly to pneumatic drive — for low-pressure compressor/pump (en-tools) and high-pressure (scuba tank charging).
 - Turbines have independent circuits and can work for electricity generation and/or directly drive a mechanical compressor (switching — automatic or manual).
 
 ### Wind Energy (Magnus Rotors)
@@ -42,7 +42,7 @@ The platform's energy system is built on renewable sources (wave, wind, solar) w
 
 - Battery buffer 200–300 kWh.
 - Priority hierarchy: Level I — life support, farm, communications; Level II — propulsion, climate; Level III — domestic.
-- Possibility of flexible power distribution reconfiguration: all energy to propulsion (storm), or to critical systems during calm periods.
+- Possibility of flexible power distribution reconfiguration: all energy to propulsion (en-storm), or to critical systems during calm periods.
 
 ---
 

@@ -27,7 +27,7 @@ Floating platform SWAHH (Small Waterplane Area Hex Hull), designed for 15 people
 
 ## Energy
 
-* **Wave generation (OWC):**
+* **Wave generation (en-OWC):**
   All 6 ellipsoidal columns work as OWC chambers.
   System produces **from 100 to 500 kW** at wave peak, base generation — 20–60 kW (see energy-systems.md).
   Two-chamber valves, double turbine scheme, part of flow to compressor for pneumatic network.
@@ -63,10 +63,10 @@ Floating platform SWAHH (Small Waterplane Area Hex Hull), designed for 15 people
 * **Standard:**
   500 g protein, 500 g vegetables/fruits, 150 g grains/day per person + 20% reserve (see biosystem-food.md).
 * **Animals:**
-  Guinea pigs (8+), goats (2×4), Vietnamese pigs (2×4), poultry (3 lines), fish (sturgeon, tilapia, etc.), insectarium (insects), worms.
+  Guinea pigs (8+), goats (2×4), Vietnamese pigs (2×4), poultry (3 lines), fish (sturgeon, tilapia, etc.), insectarium (en-insects), worms.
 * **Plants:**
   Up to 300 m² hydro- and aquaponics (see aquaponic-algae.md, garden.md).
-  Vegetables, greens, tubers, berries (everbearing), fruit trees, halophytes around perimeter, tropical and unusual species.
+  Vegetables, greens, tubers, berries (en-everbearing), fruit trees, halophytes around perimeter, tropical and unusual species.
   Multi-tier, container, vertical plantings, dwarf trees.
 * **Microalgae:**
   1–1.5 m³ photobioreactors (spirulina, chlorella), up to 3.5 tons biomass per year, up to 50% feed for animals and fish.
