@@ -40,7 +40,7 @@ The platform is initially designed as a "future-proof" object — that is, capab
 
 ## Materials and Engineering Solutions
 
-- Implementation of new composites, resins, bioplastics (see bioplastics-organics.md), including using locally grown algae, cellulose, chitin.
+- Implementation of new composites, resins, bioplastics (see bioplastics-organics), including using locally grown algae, cellulose, chitin.
 - Use of smart materials (gel-like gaskets, flexible sensors, self-healing coatings) for insulation, sanitation, corrosion protection.
 - [Idea] Possibility of "growing" small metal parts using electrodeposition from seawater (galvanics).
 

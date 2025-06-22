@@ -2,41 +2,41 @@
 
 Проект полностью автономной плавучей платформы для долгосрочного проживания в открытом море с замкнутыми циклами жизнеобеспечения, энергетики и производства.
 
-**🌐 [English version](../en/index.md)**
+**🌐 [English version](../en/index)**
 
 ---
 
 ## Документация проекта
 
 ### 📋 Общее описание
-- **[description.md](description.md)** — Полное описание платформы и всех систем
+- **[description.md](description)** — Полное описание платформы и всех систем
 
 ### 🏗️ Конструкция и производство
-- **[platform-construction.md](platform-construction.md)** — Конструкция платформы и строительство
-- **[mini-fab.md](mini-fab.md)** — Мини-фабрика и производственные процессы
+- **[platform-construction.md](platform-construction)** — Конструкция платформы и строительство
+- **[mini-fab.md](mini-fab)** — Мини-фабрика и производственные процессы
 
 ### ⚡ Энергетика и инженерия
-- **[energy-systems.md](energy-systems.md)** — Энергетические системы платформы
-- **[water-system.md](water-system.md)** — Система водообеспечения и рециркуляции
-- **[pneumo-automation.md](pneumo-automation.md)** — Пневматическая и гидроавтоматика
-- **[electrochemistry.md](electrochemistry.md)** — Электрохимия и электротехнологии
+- **[energy-systems.md](energy-systems)** — Энергетические системы платформы
+- **[water-system.md](water-system)** — Система водообеспечения и рециркуляции
+- **[pneumo-automation.md](pneumo-automation)** — Пневматическая и гидроавтоматика
+- **[electrochemistry.md](electrochemistry)** — Электрохимия и электротехнологии
 
 ### 🌱 Биосистемы и питание
-- **[biosystem-food.md](biosystem-food.md)** — Биосистема и производство пищи
-- **[aquaponics-algae.md](aquaponic-algae.md)** — Аквапоника, водоросли и биотехнологии
-- **[garden.md](garden.md)** — Растительный план для морской платформы
-- **[food-diversity.md](food-diversity.md)** — Вкусовое разнообразие и культура питания
+- **[biosystem-food.md](biosystem-food)** — Биосистема и производство пищи
+- **[aquaponics-algae.md](aquaponic-algae)** — Аквапоника, водоросли и биотехнологии
+- **[garden.md](garden)** — Растительный план для морской платформы
+- **[food-diversity.md](food-diversity)** — Вкусовое разнообразие и культура питания
 
 ### 🧪 Материалы и химия
-- **[bioplastics-organics.md](bioplastics-organics.md)** — Биополимеры и органические циклы
-- **[hygiene-products.md](hygiene-products.md)** — Замкнутые циклы бытовой химии и гигиены
+- **[bioplastics-organics.md](bioplastics-organics)** — Биополимеры и органические циклы
+- **[hygiene-products.md](hygiene-products)** — Замкнутые циклы бытовой химии и гигиены
 
 ### 🛡️ Безопасность и управление
-- **[safety-comm.md](safety-comm.md)** — Безопасность, аварийные системы и связь
+- **[safety-comm.md](safety-comm)** — Безопасность, аварийные системы и связь
 
 ### 💰 Экономика и перспективы
-- **[economics.md](economics.md)** — Экономика платформы
-- **[emerging-tech.md](emerging-tech.md)** — Перспективные и внедряемые технологии
+- **[economics.md](economics)** — Экономика платформы
+- **[emerging-tech.md](emerging-tech)** — Перспективные и внедряемые технологии
 
 ---
 

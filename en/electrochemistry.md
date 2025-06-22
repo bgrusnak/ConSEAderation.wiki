@@ -28,4 +28,4 @@ The platform uses electrochemical methods to obtain essential reagents (chlorine
 
 ## Links
 
-- [description.md#electrochemistry-and-electrotechnologies](description.md)
+- [description.md#electrochemistry-and-electrotechnologies](description)

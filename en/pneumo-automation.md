@@ -28,4 +28,4 @@ The entire platform is automated using pneumatics and hydro-automation. This gua
 
 ## Links
 
-- [description.md#pneumatics-and-hydro-automation](description.md)
+- [description.md#pneumatics-and-hydro-automation](description)

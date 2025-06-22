@@ -14,14 +14,14 @@ Floating platform SWAHH (Small Waterplane Area Hex Hull), designed for 15 people
 * **Columns:**
   6 ellipsoidal columns at platform vertices.
   Each column — large volume OWC chamber, provides buoyancy and stability.
-  Height 12 m, ellipsoidal cross-section (dimensions see platform-construction.md), with dry compartment, shaft, rigid bulkhead.
+  Height 12 m, ellipsoidal cross-section (dimensions see platform-construction), with dry compartment, shaft, rigid bulkhead.
   Floats — truncated ellipsoidal cones with hemispherical bottom, provide buoyancy reserve and level waterline.
 * **Materials:**
   Foam glass with basalt fiber reinforcement (fiber produced on-site), all large structures — casting only.
   Modules and molds reusable, part of tooling — foam glass, plastic or metal.
 * **Construction:**
   Layer-by-layer structure growth using solar concentrators (40–80 m² mirrors) and mini-furnace; possible assembly on unequipped shore.
-  Mini-shop for repair and production of all elements (see mini-fab.md).
+  Mini-shop for repair and production of all elements (see mini-fab).
 
 ---
 
@@ -29,7 +29,7 @@ Floating platform SWAHH (Small Waterplane Area Hex Hull), designed for 15 people
 
 * **Wave generation (OWC):**
   All 6 ellipsoidal columns work as OWC chambers.
-  System produces **from 100 to 500 kW** at wave peak, base generation — 20–60 kW (see energy-systems.md).
+  System produces **from 100 to 500 kW** at wave peak, base generation — 20–60 kW (see energy-systems).
   Two-chamber valves, double turbine scheme, part of flow to compressor for pneumatic network.
 * **Solar concentrators:**
   80–85 m² mirrors, efficiency ~60%, up to 40–45 kW thermal power (water heating, desalination, tech processes).
@@ -61,11 +61,11 @@ Floating platform SWAHH (Small Waterplane Area Hex Hull), designed for 15 people
 ## Biosystem and Nutrition
 
 * **Standard:**
-  500 g protein, 500 g vegetables/fruits, 150 g grains/day per person + 20% reserve (see biosystem-food.md).
+  500 g protein, 500 g vegetables/fruits, 150 g grains/day per person + 20% reserve (see biosystem-food).
 * **Animals:**
   Guinea pigs (8+), goats (2×4), Vietnamese pigs (2×4), poultry (3 lines), fish (sturgeon, tilapia, etc.), insectarium (insects), worms.
 * **Plants:**
-  Up to 300 m² hydro- and aquaponics (see aquaponic-algae.md, garden.md).
+  Up to 300 m² hydro- and aquaponics (see aquaponic-algae.md, garden).
   Vegetables, greens, tubers, berries (everbearing), fruit trees, halophytes around perimeter, tropical and unusual species.
   Multi-tier, container, vertical plantings, dwarf trees.
 * **Microalgae:**
@@ -93,7 +93,7 @@ Floating platform SWAHH (Small Waterplane Area Hex Hull), designed for 15 people
 ## Pneumatic and Hydro-automation
 
 * **Pneumatics:**
-  Valves, relays, drives, emergency systems, logic on membranes/jets/springs (see pneumo-automation.md).
+  Valves, relays, drives, emergency systems, logic on membranes/jets/springs (see pneumo-automation).
 * **Hydro-automation:**
   Pumps, irrigation, emergency systems.
 * **Backup:**
@@ -108,7 +108,7 @@ Floating platform SWAHH (Small Waterplane Area Hex Hull), designed for 15 people
 * **Galvanics:**
   Part coating and repair, metal growing, corrosion protection.
 * **Electroorganics:**
-  Hydrogen peroxide, biocides, EDM drilling (see electrochemistry.md).
+  Hydrogen peroxide, biocides, EDM drilling (see electrochemistry).
 * **Equipment:**
   Electrodes (graphite, iron, copper), PVC reactors, power supplies — on solar/wave energy.
 
@@ -123,7 +123,7 @@ Floating platform SWAHH (Small Waterplane Area Hex Hull), designed for 15 people
 * **Communications:**
   Local network, emergency satellite communications, mechanical and pneumatic signals.
 * **Backup:**
-  All emergency systems duplicated, priority — manual control (see safety-comm.md).
+  All emergency systems duplicated, priority — manual control (see safety-comm).
 
 ---
 
@@ -134,7 +134,7 @@ Floating platform SWAHH (Small Waterplane Area Hex Hull), designed for 15 people
   Surfactants — from saponin-containing plants (sapindus, soapwort).
   Cellulose and paper — from amaranth, moringa, microbial cellulose.
   Hypochlorite for disinfection — from brine after desalination.
-  Enzymatic and biodegradable detergents, all safe for septic tanks (see hygiene-products.md).
+  Enzymatic and biodegradable detergents, all safe for septic tanks (see hygiene-products).
 * **Coverage:**
   2 sapindus + 2 m² soapwort = 100–200% household platform needs.
 
@@ -143,7 +143,7 @@ Floating platform SWAHH (Small Waterplane Area Hex Hull), designed for 15 people
 ## Economics and Finance
 
 * **Capital costs:**
-  ~$250,000 for 15 people (see economics.md), including all engineering, biotechnological systems, starting materials, tools.
+  ~$250,000 for 15 people (see economics), including all engineering, biotechnological systems, starting materials, tools.
 * **Reserves:**
   5–10% capital costs — "black fund" for failures and repair, minimal consumables and starter cultures fund.
 * **Operation:**
@@ -154,7 +154,7 @@ Floating platform SWAHH (Small Waterplane Area Hex Hull), designed for 15 people
 ## Emerging Technologies
 
 * **Synthetic biology:**
-  Mini-fermenters, own production of vitamins, amino acids, enzymes, medicines (see emerging-tech.md).
+  Mini-fermenters, own production of vitamins, amino acids, enzymes, medicines (see emerging-tech).
 * **Insectariums:**
   Fast protein, waste disposal, backup nutrition line.
 * **Fungi, microbial fuel cells:**
