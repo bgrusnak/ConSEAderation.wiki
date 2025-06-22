@@ -28,5 +28,5 @@
 
 ## Ссылки
 
-- [description.md#электрохимия-и-электротехнологии](description)
+- [description.md#электрохимия-и-электротехнологии](description.md)
 

@@ -28,5 +28,5 @@
 
 ## Ссылки
 
-- [description.md#пневматика-и-гидроавтоматика](description)
+- [description.md#пневматика-и-гидроавтоматика](description.md)
 

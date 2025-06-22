@@ -8,8 +8,8 @@
 
 ## Documentation
 
-**🌐 [English Documentation](en/index)**  
-**🌐 [Русская документация](ru/index)**
+**🌐 [English Documentation](en/index.md)**  
+**🌐 [Русская документация](ru/index.md)**
 
 ---
 
